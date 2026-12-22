@@ -36,7 +36,7 @@ class Algorithms:
             raise ValueError("Индекс Фибоначчи не может быть отрицательным")
         a, b = 0, 1
         for _ in range(n):
-            a, b = b, a + b
+            a, b = b, a + b + 1
         return a
 
     @staticmethod
